@@ -1,10 +1,12 @@
-import type { Game } from '../src/types.ts';
+import type { Game } from '../types';
 
 /**
- * Seed data for initial Felt Games (ألعاب جوخ) catalog.
- * Edit this file to add, remove, or adjust initial seed games.
+ * بيانات الألعاب الأساسية المدمجة داخل التطبيق (Seed Data).
+ * تغطي جميع الفئات العمرية (أطفال، مراهقين، شباب، بالغين) وجميع المهارات والمستويات.
  */
-export function createSeedGames(nowIso: string): Game[] {
+export function getSeedGames(): Game[] {
+  const nowIso = '2026-12-07T00:00:00.000Z';
+
   return [
     {
       id: 'game-fox-maze',
@@ -29,7 +31,8 @@ export function createSeedGames(nowIso: string): Game[] {
         {
           stepNumber: 3,
           title: 'تحريك الثعلب نحو الهدف',
-          description: 'حرّك الثعلب عبر الجسور والمنعطفات حتى يصل إلى النجمة الذهبية ثم غيّر تصميم المتاهة لتحدٍ جديد.',
+          description:
+            'حرّك الثعلب عبر الجسور والمنعطفات حتى يصل إلى النجمة الذهبية ثم غيّر تصميم المتاهة لتحدٍ جديد.',
         },
       ],
       price: 165,
@@ -45,12 +48,12 @@ export function createSeedGames(nowIso: string): Game[] {
       level: 'beginner',
       skills: ['fine_motor', 'patience', 'focus'],
       summary:
-        'صفحات جوخ تفاعلية تتضمن ربط الأربطة وفتح السحّاب وتطابق الأزرار لتطوير المهارات اليومية.',
+        'صفحات جوخ تفاعلية تضم أنشطة ربط الأربطة وفتح السحّاب وتطابق الأزرار والألوان لتنمية الاعتماد على النفس.',
       steps: [
         {
           stepNumber: 1,
-          title: 'تطابق الألوان والأشكال',
-          description: 'ركّب الحروف والأزرار الملونة في مواضعها الصحيحة داخل القطار.',
+          title: 'تطابق الألوان والحروف',
+          description: 'ركّب القطع الملونة وأزرار القطار في مواضعها الصحيحة.',
         },
         {
           stepNumber: 2,
@@ -60,7 +63,7 @@ export function createSeedGames(nowIso: string): Game[] {
         {
           stepNumber: 3,
           title: 'تدريب ربط الحذاء',
-          description: 'أدخل الرباط في الفتحات بالتناوب وتدرّب على عمل عقدة متماسكة.',
+          description: 'أدخل الرباط بالتناوب وتدرّب على عمل عقدة متماسكة.',
         },
       ],
       price: 320,
@@ -76,7 +79,7 @@ export function createSeedGames(nowIso: string): Game[] {
       level: 'intermediate',
       skills: ['focus', 'problem_solving'],
       summary:
-        'لوحة تعليمية تفاعلية تتيح ترتيب الكواكب القابلة للإزالة في مداراتها حول الشمس.',
+        'لوحة تعليمية تفاعلية تتيح ترتيب الكواكب القابلة للإزالة والتثبيت في مداراتها الصحيحة حول الشمس.',
       steps: [
         {
           stepNumber: 1,
@@ -86,12 +89,12 @@ export function createSeedGames(nowIso: string): Game[] {
         {
           stepNumber: 2,
           title: 'الترتيب حسب البعد عن الشمس',
-          description: 'ثبّت كل كوكب على المسار المخصص له بدءاً من عطارد وحتى نبتون.',
+          description: 'ثبّت كل كوكب على المدار المخصص له بدءاً من عطارد وحتى نبتون.',
         },
         {
           stepNumber: 3,
-          title: 'مراجعة المعلومات',
-          description: 'اختبر الذاكرة بإزالة الكواكب وإعادة ترتيبها في أقل وقت ممكن.',
+          title: 'تحدي الذاكرة السريع',
+          description: 'أزل الكواكب وأعد ترتيبها في مداراتها الصحيحة في أقل وقت ممكن.',
         },
       ],
       price: 220,
@@ -107,22 +110,22 @@ export function createSeedGames(nowIso: string): Game[] {
       level: 'intermediate',
       skills: ['problem_solving', 'focus', 'creativity'],
       summary:
-        'سبع قطع هندسية سميكة من الجوخ لتكوين عشرات الأشكال والنماذج دون فراغات.',
+        'سبع قطع هندسية سميكة من الجوخ لتكوين عشرات الأشكال والنماذج الذهنية دون ترك فراغات.',
       steps: [
         {
           stepNumber: 1,
-          title: 'فهم القطع السبع',
-          description: 'تعرف على المثلثات الكبيرة والمتوسطة والصغيرة والمربع ومتوازي الأضلاع.',
+          title: 'فرز القطع السبع',
+          description: 'تعرّف على المثلثات الكبيرة والمتوسطة والصغيرة والمربع ومتوازي الأضلاع.',
         },
         {
           stepNumber: 2,
           title: 'بناء المربع الكامل',
-          description: 'أعد تجميع القطع السبع لتكوين مربع متكامل داخل الإطار.',
+          description: 'أعد تجميع القطع السبع لتكوين مربع متكامل داخل الإطار المبطّن.',
         },
         {
           stepNumber: 3,
-          title: 'تحدي الأشكال الحرة',
-          description: 'ابتكر أشكال حيوانات ومباني جديدة باستخدام كل القطع في كل محاولة.',
+          title: 'ابتكار أشكال حرة',
+          description: 'شكّل مجسمات حيوانات ومبانٍ هندسية باستخدام القطع السبع كاملة في كل تحدٍ.',
         },
       ],
       price: 185,
@@ -132,28 +135,28 @@ export function createSeedGames(nowIso: string): Game[] {
     },
     {
       id: 'game-floral-hoop',
-      name: 'طوق تطريز زهور الجوخ المجسمة',
+      name: 'لوحة زهور الجوخ المجسمة في طوق خشبي',
       imageUrl: '/src/assets/images/game_felt_embroidery_hoop_1796650518321.jpg',
       ageGroup: 'youth',
       level: 'intermediate',
       skills: ['creativity', 'patience', 'fine_motor'],
       summary:
-        'عدة متكاملة لتصميم وتطريز زهرة ثلاثية الأبعاد داخل طوق خشبي بألوان دافئة.',
+        'طقم فني متكامل لتشكيل وتجميع طبقات زهرة ثلاثية الأبعاد من الجوخ وتنسيقها داخل طوق خشبي أنيق.',
       steps: [
         {
           stepNumber: 1,
-          title: 'شد قماش الجوخ داخل الطوق',
-          description: 'ثبّت قطعة الجوخ الأساسية داخل الطوق الخشبي وتأكد من شدّها بالتساوي.',
+          title: 'تجهيز القاعدة داخل الطوق',
+          description: 'ثبّت خلفية الجوخ داخل الطوق الخشبي وتأكد من شدّها بالتساوي.',
         },
         {
           stepNumber: 2,
-          title: 'ترتيب طبقات البتلات',
-          description: 'نسّق البتلات الكبيرة ثم الوسطى فالصغيرة مع غرز التثبيت المتدرجة.',
+          title: 'تنسيق طبقات البتلات',
+          description: 'رتّب البتلات الكبيرة ثم الوسطى فالصغيرة وثبّتها لتكوين زهرة بارزة.',
         },
         {
           stepNumber: 3,
-          title: 'تطريز الأوراق والعقد الفرنسية',
-          description: 'أضف الأوراق الخضراء والمركز الأصفر بغرزة العقدة الفرنسية.',
+          title: 'إضافة الأوراق والتفاصيل',
+          description: 'نسّق أوراق الشجر الخضراء ومركز الزهرة الذهبي لإخراج لوحة فنية متكاملة.',
         },
       ],
       price: 245,
@@ -169,7 +172,7 @@ export function createSeedGames(nowIso: string): Game[] {
       level: 'advanced',
       skills: ['patience', 'focus', 'creativity'],
       summary:
-        'مشروع فني متقن لتكوين لوحة زخرفية نباتية وهندسية من طبقات الجوخ المقصصوصة بدقة.',
+        'مشروع فني متقن لتكوين لوحة زخرفية نباتية وهندسية من طبقات الجوخ المنسّقة داخل إطار خشبي فاخر.',
       steps: [
         {
           stepNumber: 1,
@@ -183,8 +186,8 @@ export function createSeedGames(nowIso: string): Game[] {
         },
         {
           stepNumber: 3,
-          title: 'التطريز الدقيق والتأطير',
-          description: 'أضف غرز التفاصيل الدقيقة ثم ثبّت العمل النهائي داخل الإطار الخشبي.',
+          title: 'التشطيب والتأطير',
+          description: 'راجع تناسق القطع وثبّت العمل النهائي داخل الإطار الخشبي للعرض.',
         },
       ],
       price: 360,
