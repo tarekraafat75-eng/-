@@ -1,0 +1,6 @@
+{
+  "name": "ألعاب جوخ — Felt Games",
+  "description": "متجر ألعاب جوخ التعليمية المصنوعة يدوياً — اختر اللعبة المناسبة حسب الفئة العمرية والمهارة والمستوى واطلبها مباشرة عبر واتساب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

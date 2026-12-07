@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+:root {
+  --yellow: #FFD400;
+  --blue: #005AD2;
+  --red: #BD0000;
+  --black: #141414;
+  --white: #FFFFFF;
+  --gray: #F3F3F3;
+  --muted: #5A5A5A;
+}
+
+@layer base {
+  html {
+    font-family: "Cairo", "Cera Pro", "Nunito", sans-serif;
+    background-color: var(--white);
+    color: var(--black);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--white);
+    color: var(--black);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 2px;
+  }
+}
+
+.block-card {
+  background-color: var(--white);
+  border: 2px solid var(--black);
+  border-radius: 16px;
+  box-shadow: 0 4px 0 var(--black);
+  transition: transform 150ms ease-out, box-shadow 150ms ease-out;
+}
+
+.block-card-interactive:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 0 var(--black);
+}
+
+.block-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  min-width: 44px;
+  padding: 12px 24px;
+  border: 2px solid var(--black);
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  box-shadow: 0 4px 0 var(--black);
+  transition: transform 100ms ease-out, box-shadow 100ms ease-out, background-color 150ms ease-out;
+  cursor: pointer;
+}
+
+.block-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 var(--black);
+}
+
+.block-btn:disabled {
+  background-color: var(--gray);
+  color: var(--muted);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.block-btn-primary {
+  background-color: var(--yellow);
+  color: var(--black);
+}
+
+.block-btn-primary:hover:not(:disabled) {
+  background-color: #f2c900;
+}
+
+.block-btn-secondary {
+  background-color: var(--blue);
+  color: var(--white);
+}
+
+.block-btn-secondary:hover:not(:disabled) {
+  background-color: #004bb0;
+}
+
+.block-btn-outline {
+  background-color: var(--white);
+  color: var(--black);
+}
+
+.block-btn-outline:hover:not(:disabled) {
+  background-color: var(--gray);
+}
+
+.block-btn-destructive {
+  background-color: var(--red);
+  color: var(--white);
+}
+
+.block-btn-destructive:hover:not(:disabled) {
+  background-color: #9e0000;
+}
+
+.block-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 8px 16px;
+  border: 2px solid var(--black);
+  border-radius: 999px;
+  background-color: var(--white);
+  color: var(--black);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: transform 100ms ease-out, background-color 150ms ease-out;
+  cursor: pointer;
+}
+
+.block-chip[aria-pressed="true"],
+.block-chip.is-selected {
+  background-color: var(--blue);
+  color: var(--white);
+}
+
+.block-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  background-color: var(--white);
+  color: var(--black);
+  border: 2px solid var(--black);
+  border-radius: 12px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.block-input.is-error {
+  border-color: var(--red);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .block-card,
+  .block-card-interactive:hover,
+  .block-btn,
+  .block-btn:active:not(:disabled),
+  .block-chip {
+    transition: none;
+    transform: none;
+  }
+}
